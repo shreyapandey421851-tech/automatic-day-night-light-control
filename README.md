@@ -54,7 +54,7 @@ A Wokwi simulation setup is included in `Simulation/`. Import `Simulation/diagra
 - `Circuit_Diagram/` — proposed circuit diagram
 - `Simulation/` — virtual circuit and instructions
 - `Documentation/` — project report and viva questions
-- `Project_Images/Practical_Evidence/` — supplied Arduino + OLED practical photo/video
+- `Project_Images/Practical_Evidence/` — evidence notes; the supplied original photo/video are included in the downloadable ZIP package, but have not been transferred into this GitHub repository
 - `HARDWARE_STATUS.md` — confirmed and unverified hardware status
 
 ## Safety
