@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="650" viewBox="0 0 1100 650">
+<rect width="1100" height="650" fill="#f8fafc"/>
+<text x="550" y="48" font-family="Arial" font-size="28" text-anchor="middle" font-weight="bold" fill="#0f172a">Automatic Day and Night Detection — Proposed Wiring</text>
+<rect x="390" y="130" width="320" height="390" rx="18" fill="#1e3a8a"/>
+<text x="550" y="175" font-family="Arial" font-size="25" text-anchor="middle" fill="white" font-weight="bold">Arduino UNO</text>
+<text x="420" y="245" font-family="Arial" font-size="19" fill="white">A0  ← LDR divider output</text>
+<text x="420" y="300" font-family="Arial" font-size="19" fill="white">A4  ↔ OLED SDA</text>
+<text x="420" y="345" font-family="Arial" font-size="19" fill="white">A5  ↔ OLED SCL</text>
+<text x="420" y="400" font-family="Arial" font-size="19" fill="white">D8  → LED via 220Ω</text>
+<text x="420" y="465" font-family="Arial" font-size="18" fill="white">5V / GND power rails</text>
+<rect x="45" y="170" width="270" height="250" rx="14" fill="#dcfce7" stroke="#15803d" stroke-width="3"/>
+<text x="180" y="210" font-family="Arial" font-size="23" text-anchor="middle" font-weight="bold" fill="#14532d">LDR voltage divider</text>
+<text x="180" y="260" font-family="Arial" font-size="19" text-anchor="middle" fill="#14532d">5V → 10kΩ resistor</text>
+<text x="180" y="305" font-family="Arial" font-size="19" text-anchor="middle" fill="#14532d">→ A0 sensing node</text>
+<text x="180" y="350" font-family="Arial" font-size="19" text-anchor="middle" fill="#14532d">→ LDR → GND</text>
+<path d="M315 300 L385 245" stroke="#15803d" stroke-width="4" fill="none"/>
+<polygon points="385,245 368,249 377,263" fill="#15803d"/>
+<rect x="790" y="130" width="260" height="180" rx="14" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/>
+<text x="920" y="175" font-family="Arial" font-size="23" text-anchor="middle" font-weight="bold" fill="#1e40af">0.96-inch OLED</text>
+<text x="920" y="220" font-family="Arial" font-size="18" text-anchor="middle" fill="#1e40af">SDA → A4</text>
+<text x="920" y="255" font-family="Arial" font-size="18" text-anchor="middle" fill="#1e40af">SCL → A5</text>
+<text x="920" y="285" font-family="Arial" font-size="16" text-anchor="middle" fill="#1e40af">VCC / GND</text>
+<path d="M710 285 L785 235" stroke="#1d4ed8" stroke-width="4" fill="none"/>
+<polygon points="785,235 767,237 776,252" fill="#1d4ed8"/>
+<rect x="790" y="370" width="260" height="160" rx="14" fill="#fee2e2" stroke="#b91c1c" stroke-width="3"/>
+<text x="920" y="415" font-family="Arial" font-size="23" text-anchor="middle" font-weight="bold" fill="#991b1b">Indicator LED</text>
+<text x="920" y="460" font-family="Arial" font-size="18" text-anchor="middle" fill="#991b1b">D8 → 220Ω → LED A</text>
+<text x="920" y="495" font-family="Arial" font-size="18" text-anchor="middle" fill="#991b1b">LED C → GND</text>
+<path d="M710 410 L785 445" stroke="#b91c1c" stroke-width="4" fill="none"/>
+<polygon points="785,445 768,433 764,449" fill="#b91c1c"/>
+<text x="550" y="590" font-family="Arial" font-size="17" text-anchor="middle" fill="#334155">Verify the exact OLED supply voltage and module pin labels before connecting power.</text>
+<text x="550" y="620" font-family="Arial" font-size="16" text-anchor="middle" fill="#64748b">Diagram shows proposed connections; physical LDR + LED integration is not yet confirmed by the supplied evidence.</text>
+</svg>
