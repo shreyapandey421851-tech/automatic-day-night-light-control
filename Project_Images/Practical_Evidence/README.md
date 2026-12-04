@@ -8,3 +8,7 @@ After completing the LDR and LED wiring, add new photos/videos showing:
 - The complete circuit and component connections.
 - OLED and LED behavior in bright conditions.
 - OLED and LED behavior in dark conditions.
+
+
+## Media file note
+The original practical photo and video are included in the downloadable project ZIP supplied with this conversation. They are not currently committed in this GitHub repository; add `arduino_oled_setup.webp` and `arduino_oled_practical_video.mp4` to this folder to publish the media alongside the notes.
